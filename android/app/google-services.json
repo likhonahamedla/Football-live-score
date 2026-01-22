@@ -1,0 +1,38 @@
+{
+  "project_info": {
+    "project_number": "897941541906",
+    "project_id": "live-score-2c6f2",
+    "storage_bucket": "live-score-2c6f2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897941541906:android:124afe556d56450ed6b4cb",
+        "android_client_info": {
+          "package_name": "com.example.live_score_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "897941541906-ovun78q8m0j8b6m0r9p5j6v6v6v6v6v6.apps.googleusercontent.com",
+          "client_type": 3,
+          "android_info": {
+            "package_name": "com.example.live_score_app",
+            "certificate_hash": "F9A6B72E14DCA5B4A68BFA31212A7B4A702058A3"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVQmInp-6Ti4G-LRGe5MaQYd5hCA0jWP0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
